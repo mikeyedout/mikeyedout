@@ -18,10 +18,10 @@
   
 <details><summary> do not int !! </summary> darkship, people who think fiction DOESN'T affect reality. i say slurs i can reclaim. retard. haha. niggga. haha. ok sorr
 <br>
-  <img width="500" height="500" src= "https://files.catbox.moe/4n3ldu.png" /> </summary> </details> </h5>
+  <img width="250" height="250" src= "https://files.catbox.moe/vs9i17.jpg" /> </summary> </details> </h5>
 
   <h5 align="center"> 
-  <img width="240" src="https://files.catbox.moe/umz42g.png" />
+  <img width="240" src="https://files.catbox.moe/4n3ldu.png" />
 <h5 align="center"> 
 
 <h5 align="center"> 
