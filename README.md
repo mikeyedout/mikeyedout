@@ -9,6 +9,10 @@
 <h5 align="center"> 
 
  <h5 align="center"> 
+  <img width="500" src="https://files.catbox.moe/4n3ldu.png" />
+<h5 align="center"> 
+
+ <h5 align="center"> 
   <img width="500" src="https://files.catbox.moe/63vdxj.png" />
 <h5 align="center"> 
   
@@ -17,7 +21,7 @@
   <img width="500" height="500" src= "https://files.catbox.moe/vs9i17.jpg" /> </summary> </details> </h5>
 
   <h5 align="center"> 
-  <img width="240" src="https://files.catbox.moe/lop9if.png" />
+  <img width="240" src="https://files.catbox.moe/umz42g.png" />
 <h5 align="center"> 
 
 <h5 align="center"> 
