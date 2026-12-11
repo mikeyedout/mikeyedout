@@ -15,8 +15,8 @@
 <details><summary> my favorite bands </summary> destroy boys, nine inch nails, fear factory , cat-crash , pinkshift , mommy-long-legs , destructo-disk , be your own pet , doll-riot
 
 <h5 align="center"> 
-<details><summary> other stuff </summary>
-please let me know if i am following somebody who is problematic i guess if its actively happening
+<details><summary> other stuff </summary> i dont care if the drama is super personal the person has to be a genuine anger to others for me to block them im so fucking sorry i thats an issue
+please let me know if i am following somebody who is problematic i guess if its **ACTIVELY** happening
 <br>
 i am carbon from pogosor ill kill you + i draw almost anything i put on my pages 
 <br> 
@@ -24,5 +24,6 @@ if i unadd you or something its most likely because i dont remember who the hell
 
   <img width="450" height="450" src= "https://files.catbox.moe/itghpr.gif" /> </summary> </details> </h5>
 
-
+<h5 align="center"> 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[atabook](https://carbonshabit.atabook.org/)  
+
