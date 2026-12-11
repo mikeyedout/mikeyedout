@@ -1,8 +1,13 @@
-<h5 align="center"> 
+ <h5 align="center"> 
   carbon / ethan / noah 
  <h5 align="center"> 
   <img width="600" src="https://files.catbox.moe/e5txcl.png" />
 <h5 align="center"> 
+
+ <h5 align="center"> 
+  <img width="240" src="https://files.catbox.moe/lop9if.png" />
+<h5 align="center"> 
+  
 <details><summary> do not int !! </summary> darkship, people who think fiction DOESN'T affect reality. i say slurs i can reclaim. retard. haha. niggga. haha. ok sorr
 
   <img width="500" height="500" src= "https://files.catbox.moe/vs9i17.jpg" /> </summary> </details> </h5>
