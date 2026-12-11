@@ -1,26 +1,27 @@
   carbon / ethan / noah 
  <h5 align="center"> 
-  <img width="240" src="https://files.catbox.moe/e5txcl.png" />
+  <img width="600" src="https://files.catbox.moe/e5txcl.png" />
 <h5 align="center"> 
 <details><summary> do not int !! </summary> pedo, zoo, pro harmful para, darkship, people who think fiction DOESN'T affect reality.  BYI i say slurs i can reclaim. retard. haha. niggga. nglet. haha. ok sorr
 
-  <img width="150" height="100" src= "https://files.catbox.moe/td8lyz.png" /> </summary> </details> </h5>
+  <img width="500" height="500" src= "https://files.catbox.moe/td8lyz.png" /> </summary> </details> </h5>
 
 <h5 align="center"> 
-<details><summary> about me ig </summary>  16+ yrs >> is/he/they >> pokepasta and pokemon creepypasta everymanhybrid music i fucking love music
+<details><summary> about me ig </summary>  16+ yrs >> is/he/they >> pokepasta and pokemon creepypasta everymanhybrid + music i fucking love music
 
-  <img width="150" height="100" src= "https://files.catbox.moe/bgwoq4.png" /> </summary> </details> </h5>
+  <img width="500" height="500" src= "https://files.catbox.moe/bgwoq4.png" /> </summary> </details> </h5>
 
 <h5 align="center"> 
 <details><summary> my favorite bands </summary> destroy boys, nine inch nails, fear factory , cat-crash , pinkshift , mommy-long-legs , destructo-disk , be your own pet , doll-riot
-<br>
+
+<details><summary> other stuff </summary>
 please let me know if i am following somebody who is problematic i guess if its actively happening
 <br>
-i am carbon from pogosor ill kill you 
+i am carbon from pogosor ill kill you + i draw almost anything i put on my pages 
 <br> 
 if i unadd you or something its most likely because i dont remember who the hell you are or something. feel free to message my ata or something
 
-  <img width="150" height="100" src= "https://files.catbox.moe/itghpr.gif" /> </summary> </details> </h5>
+  <img width="450" height="450" src= "https://files.catbox.moe/itghpr.gif" /> </summary> </details> </h5>
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[atabook](https://carbonshabit.atabook.org/)  
