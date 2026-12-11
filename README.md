@@ -38,7 +38,8 @@ destroy boys, nine inch nails, fear factory , cat-crash , pinkshift , mommy-long
 <h5 align="center"> 
 
 <h5 align="center"> 
-<details><summary> other stuff </summary> i dont care if the drama is super personal the person has to be a genuine anger to others for me to block them im so fucking sorry i thats an issue
+<details><summary> other stuff </summary> i dont care if the drama is super personal the person has to be a genuine danger to others for me to block them im so fucking sorry if thats an issue
+<br>
 please let me know if i am following somebody who is problematic i guess if its **ACTIVELY** happening
 <br>
 i am carbon from pogosor ill kill you + i draw almost anything i put on my pages 
