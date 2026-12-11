@@ -9,11 +9,11 @@
 <h5 align="center"> 
 
  <h5 align="center"> 
-  <img width="500" src="https://files.catbox.moe/4n3ldu.png" />
+  <img width="500" src="https://files.catbox.moe/63vdxj.png" />
 <h5 align="center"> 
   
 <details><summary> do not int !! </summary> darkship, people who think fiction DOESN'T affect reality. i say slurs i can reclaim. retard. haha. niggga. haha. ok sorr
-
+<br>
   <img width="500" height="500" src= "https://files.catbox.moe/vs9i17.jpg" /> </summary> </details> </h5>
 
   <h5 align="center"> 
@@ -30,7 +30,7 @@ destroy boys, nine inch nails, fear factory , cat-crash , pinkshift , mommy-long
   <img width="1050" height="550" src= "https://files.catbox.moe/bgwoq4.png" /> </summary> </details> </h5>
 
   <h5 align="center"> 
-  <img width="240" src="https://files.catbox.moe/lop9if.png" />
+  <img width="240" src="https://files.catbox.moe/4k4mko.jpg" />
 <h5 align="center"> 
 
 <h5 align="center"> 
