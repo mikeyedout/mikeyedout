@@ -4,16 +4,17 @@
 <h5 align="center"> 
 <details><summary> do not int !! </summary> pedo, zoo, pro harmful para, darkship, people who think fiction DOESN'T affect reality.  BYI i say slurs i can reclaim. retard. haha. niggga. nglet. haha. ok sorr
 
-  <img width="500" height="500" src= "https://files.catbox.moe/td8lyz.png" /> </summary> </details> </h5>
+  <img width="500" height="500" src= "https://files.catbox.moe/vs9i17.jpg" /> </summary> </details> </h5>
 
 <h5 align="center"> 
 <details><summary> about me ig </summary>  16+ yrs >> is/he/they >> pokepasta and pokemon creepypasta everymanhybrid + music i fucking love music
 
-  <img width="500" height="500" src= "https://files.catbox.moe/bgwoq4.png" /> </summary> </details> </h5>
+  <img width="1050" height="550" src= "https://files.catbox.moe/bgwoq4.png" /> </summary> </details> </h5>
 
 <h5 align="center"> 
 <details><summary> my favorite bands </summary> destroy boys, nine inch nails, fear factory , cat-crash , pinkshift , mommy-long-legs , destructo-disk , be your own pet , doll-riot
 
+<h5 align="center"> 
 <details><summary> other stuff </summary>
 please let me know if i am following somebody who is problematic i guess if its actively happening
 <br>
