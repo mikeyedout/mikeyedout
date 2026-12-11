@@ -42,7 +42,7 @@ destroy boys, nine inch nails, fear factory , cat-crash , pinkshift , mommy-long
 <br>
 please let me know if i am following somebody who is problematic i guess if its **ACTIVELY** happening
 <br>
-i am carbon from pogosor ill kill you + i draw almost anything i put on my pages 
+i am carbon from pogosor ill kill you + i draw  
 <br> 
 if i unadd you or something its most likely because i dont remember who the hell you are or something. feel free to message my ata or something
 
