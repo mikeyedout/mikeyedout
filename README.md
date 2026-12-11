@@ -2,32 +2,18 @@
 
 SIGN MY ATA!
 
-habit + carbon + mike / red 
- _he they_
+carbon / ethan
+ _he it_
 
-**osdd-1b sys**
-
-**cognitive impariment** 
-
------
-
-
+---
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=comic+sans&pause=1000&color=F70A0A&background=FFFFFF00&width=435&lines=interests!)](https://git.io/typing-svg)
 
 **pokepasta , everymanhybrid , tribe12 , pogosor , from gold to silver , creepypasta , tmc = the mandela catalog , fnaf , pokemon in general , resarching things, animals, tapestrys, soccer/futbol, chemical reactions/chemestry, + taxidermy & music bands**
 
 .. __i also really enjoy destroy boys, fear factory, pinkshift, deftones, lizzo, the living tombstone, the dredson dolls, mommy long legs + nine inch nails__!! (music wise)
-___
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=comic+sans&pause=1000&color=F70A0A&background=FFFFFF00&width=435&lines=about+me!!+mike!!)](https://git.io/typing-svg)
+---
 
-i develop games and i code , i 3d model + i also draw a bunch. feel free to ask me about comms as they are open literally 24/7
-
-
-
-
-
-___
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=comic+sans&weight=200&pause=1000&color=F7E652&background=FFFFFF00&width=435&lines=ponytown!!!)](https://git.io/typing-svg)
 
 whisper me if you wanna be friends, i enjoy making friends. esp people i can relate too
